@@ -1,0 +1,3 @@
+Version 2.0 — Forest Green & Copper
+Original pages and assets retained. Seven project pages added; raw academic reports withheld to protect student IDs. Additional GitHub portfolio linked, not imported. Fifteen new short editorial drafts require author review before publication; context years are not publication dates. Existing article dates retained. Reused portfolio photos are illustrative. Local link check: []
+Browser and external links not tested. Deploy contents of ZIP at repository root; preserve custom domain settings.

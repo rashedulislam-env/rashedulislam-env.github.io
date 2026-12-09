@@ -1,13 +1,13 @@
 {
-  "title": "How AI Can Support Environmental Monitoring and Decision-Making",
-  "category": "AI & Data",
-  "summary": "AI can help detect patterns and prioritize attention, but environmental decisions still depend on sound data, domain knowledge, and verification.",
-  "context": "",
-  "date_label": "By Md Rashedul Islam · September 2026 · Professional Insight · 2 min read",
-  "cover": "",
   "body": "<h2>Where AI can add value</h2><p>Environmental systems generate complex data across time, space, equipment, and processes. Machine learning can help classify observations, detect anomalies, estimate difficult-to-measure variables, forecast trends, and identify relationships that deserve investigation. In industry, a useful system might flag an unusual combination of water use, energy demand, production quantity, and process conditions.</p><h2>Prediction is not explanation</h2><p>A model can identify a statistical pattern without proving why it exists. That distinction matters because corrective action requires understanding physical processes, operating conditions, and regulatory context. If a model predicts poor treatment performance, operators still need to investigate influent, equipment, dosing, aeration, flow, temperature, maintenance, and other causes.</p><h2>Data quality controls model quality</h2><p>Environmental datasets often contain missing readings, sensor drift, inconsistent sampling, changes in laboratory methods, and operational shifts. A model trained on weak data can produce confident-looking but unreliable outputs. Development should include validation, transparent assumptions, appropriate testing, uncertainty assessment, and ongoing performance checks.</p><h2>Human-centered environmental AI</h2><p>The most useful systems present information in a way that supports a decision: an anomaly alert, a forecast with uncertainty, a ranked set of possible drivers, or a visualization comparing current and historical conditions. Environmental AI should be judged by whether it improves monitoring, understanding, and action—not by how advanced the algorithm sounds.</p><h2>Key takeaway</h2><p>Credible environmental improvement depends on connecting measurement with operational context, management responsibility, and verification. The strongest sustainability decisions are those that can be explained, checked, and translated into practical action.</p><h2>References &amp; further reading</h2><ul><li><a href=\"https://www.epa.gov/ems/basics-ems\" rel=\"noopener\" target=\"_blank\">U.S. EPA — Basics of an Environmental Management System ↗</a></li></ul><p><em>Views expressed here are my professional and educational perspective. Mention of an organization or standard does not imply endorsement or affiliation.</em></p>",
+  "date_label": "By Md Rashedul Islam · March 2026 · Professional Insight · 2 min read",
+  "summary": "AI can help detect patterns and prioritize attention, but environmental decisions still depend on sound data, domain knowledge, and verification.",
+  "featured": false,
   "order": 9,
+  "context": "",
   "original": true,
   "visible": true,
-  "featured": false
+  "cover": "",
+  "title": "How AI Can Support Environmental Monitoring and Decision-Making",
+  "category": "AI & Data"
 }

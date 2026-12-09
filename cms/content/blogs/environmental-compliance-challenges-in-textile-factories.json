@@ -7,5 +7,7 @@
   "cover": "",
   "body": "<p>Compliance begins with a facility-specific register of obligations.</p><h2>Practical approach</h2><p>Compare permits, discharge records, chemical inventories and operating conditions.</p><h2>Quality and limitations</h2><p>Prioritize evidence of actual controls rather than documentation alone.</p><h2>Applying the approach</h2><p>Start with a documented baseline and define the decision that the assessment will support. Record data sources, assumptions and responsibilities. Review the results with relevant technical personnel before adopting changes, and retain evidence for subsequent evaluation.</p><h2>Further reading</h2><p><a href=\"https://www.epa.gov/\">Official technical resource ↗</a></p><p><a href=\"../projects.html\">Explore related engineering projects</a> · <a href=\"../insights.html\">All insights</a></p>",
   "order": 16,
-  "original": true
+  "original": true,
+  "visible": true,
+  "featured": false
 }

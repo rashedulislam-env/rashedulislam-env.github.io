@@ -1,9 +1,11 @@
 {
   "title": "PlumeTwin",
   "category": "Contaminated sites",
-  "details": "Digital engineering toolkit \u00b7 GitHub portfolio",
+  "details": "Digital engineering toolkit · GitHub portfolio",
   "summary": "Lightweight digital-twin toolkit for hydrocarbon spill sites: analytical plume transport, kriging interpolation, plume delineation (GeoJSON) and monitoring-data assimilation.",
   "cover": "",
   "order": 8,
-  "body": "## Overview\n\nLightweight digital-twin toolkit for hydrocarbon spill sites: analytical plume transport, kriging interpolation, plume delineation (GeoJSON) and monitoring-data assimilation.\n\n## Toolkit functions\n\ntransport, interpolate, delineate, assimilate\n\n## Source code\n\n[View repository](https://github.com/rashedulislamenv/plumetwin)\n\nFunction descriptions are from the portfolio; independent performance validation is not claimed.\n\n[All projects](/projects.html)"
+  "body": "## Overview\n\nLightweight digital-twin toolkit for hydrocarbon spill sites: analytical plume transport, kriging interpolation, plume delineation (GeoJSON) and monitoring-data assimilation.\n\n## Toolkit functions\n\ntransport, interpolate, delineate, assimilate\n\n## Source code\n\n[View repository](https://github.com/rashedulislamenv/plumetwin)\n\nFunction descriptions are from the portfolio; independent performance validation is not claimed.\n\n[All projects](/projects.html)",
+  "visible": true,
+  "featured": false
 }

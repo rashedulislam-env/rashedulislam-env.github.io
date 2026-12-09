@@ -1,0 +1,10 @@
+V3.1 — Structured CMS upgrade
+1. In GitHub Desktop, fetch and pull any remote changes. Back up the repository.
+2. If you have edited content since V3.0, do not overwrite it with this package: migrate those edits first.
+3. Extract this ZIP into the repository root, replacing matching files. Do not delete .git.
+4. Commit and push to main. Wait for the existing GitHub Actions deployment to finish.
+5. Open https://mdrashedulislam.com/admin/ and refresh. Login is unchanged.
+6. Select a category, expand a section, edit fields, save and publish via editorial workflow.
+7. Verify a small reversible edit on the public website. Restore it if desired.
+
+This upgrade preserves original assets, blog and project records, and the OAuth configuration. Existing professional pages use structured fields mapped to the original layout. Publications are repeatable records; blogs and projects can be created, hidden, ordered and featured. Homepage features up to three of each. Navigation and selected colors/fonts are editable. Some complex layouts, new experience/award/service cards, and advanced styling still require code. Existing HTML in blog/project bodies may need Markdown mode. Preview and OAuth publishing require live browser verification. Do not expose OAuth secrets; rotate any previously exposed secret.

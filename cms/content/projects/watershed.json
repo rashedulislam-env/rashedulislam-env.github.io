@@ -5,5 +5,7 @@
   "summary": "Identify drainage contributing to a low point within city limits.",
   "cover": "/assets/projects/watershed.png",
   "body": "<h2>Objective</h2><p>Identify drainage contributing to a low point within city limits.</p><h2>Method and findings</h2><p>The Python workflow uses municipal boundaries, DEM conditioning, flow direction, accumulation and catchment delineation. Results depend on DEM resolution and outlet selection.</p><img alt=\"Original project figure\" class=\"project-image\" loading=\"lazy\" src=\"assets/projects/watershed.png\"/><p><a href=\"projects.html\">← All projects</a></p>",
-  "order": 2
+  "order": 2,
+  "visible": true,
+  "featured": true
 }

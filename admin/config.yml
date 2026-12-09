@@ -12,8 +12,2453 @@
   "site_url": "https://mdrashedulislam.com",
   "collections": [
     {
+      "name": "index_editor",
+      "label": "Homepage",
+      "files": [
+        {
+          "name": "index",
+          "label": "Homepage",
+          "file": "cms/content/editor/index.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "Research. Industry. Innovation. Environmental impact.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "headline",
+                  "label": "Main headline",
+                  "widget": "string"
+                },
+                {
+                  "name": "item_0",
+                  "label": "Environmental Engineering · Sustainability · Applied Research",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Environmental impact.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Link: Explore Research →",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "Statistics",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "10",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Research publications",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "400+",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Professional audits",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "3",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Countries with audit experience",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "5",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Research themes",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "2026",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "M.S. Environmental Engineering",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_10",
+                  "label": "Research citation metrics are intentionally kept off the homepage until the next veri",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_3",
+              "label": "Research & Engineering Projects",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Selected work",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Research & Engineering Projects",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_24",
+                  "label": "Link: Explore all seven projects →",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_4",
+              "label": "Professional engagement",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Professional engagement",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Link: Organic & Textile Conference 2023",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Image: Organic & Textile Conference 2023",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Organic & Textile Conference 2023",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Link: Textile Exchange Conference 2024",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Image: Textile Exchange Conference 2024",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "Textile Exchange Conference 2024",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Link: GIS fieldwork",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "Image: GIS fieldwork",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "GIS fieldwork",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_5",
+              "label": "A professional ecosystem, not just an online résumé.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Start here",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "A professional ecosystem, not just an online résumé.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Explore the part of my work most relevant to you—from research and publications to in",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Link: R Research Environmental research & applied projects Water, susta",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Research",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Environmental research & applied projects",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "Water, sustainable textiles, environmental data, GIS, LCA, and resource efficiency.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Explore research →",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "Link: 400+ Experience International sustainability & compliance work Au",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "Experience",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_10",
+                  "label": "International sustainability & compliance work",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_11",
+                  "label": "Auditing, quality assurance, traceability, management systems, and corrective action ",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_12",
+                  "label": "View experience →",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_13",
+                  "label": "Link: 10 Publications Scholarly research portfolio Research spanning en",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_14",
+                  "label": "Publications",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_15",
+                  "label": "Scholarly research portfolio",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_16",
+                  "label": "Research spanning environmental engineering, water systems, AI, GIS, climate, and sus",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_17",
+                  "label": "View publications →",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_18",
+                  "label": "Link: I Innovation Environmental technology & intellectual property A d",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_19",
+                  "label": "Innovation",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_20",
+                  "label": "Environmental technology & intellectual property",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_21",
+                  "label": "A dedicated home for validated innovation, prototypes, and patent-related work as off",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_22",
+                  "label": "Explore innovation →",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_23",
+                  "label": "Link: ↗ Insights Research & sustainability insights Professional writin",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_24",
+                  "label": "Insights",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_25",
+                  "label": "Research & sustainability insights",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_26",
+                  "label": "Professional writing that connects engineering evidence, factory experience, and sust",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_27",
+                  "label": "Read insights →",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_28",
+                  "label": "Link: C Consulting Independent sustainability consulting Readiness, gap",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_29",
+                  "label": "Consulting",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_30",
+                  "label": "Independent sustainability consulting",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_31",
+                  "label": "Readiness, gap assessment, resource efficiency, traceability, training, and correctiv",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_32",
+                  "label": "View services →",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_6",
+              "label": "Connected environmental problems need connected solutions.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Research themes",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Connected environmental problems need connected solutions.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "My work sits at the intersection of industrial sustainability, environmental engineer",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "01",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Sustainable & Circular Textiles",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Environmental performance, recycled materials, traceability, circularity, and respons",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "02",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Water & Wastewater Systems",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "Industrial wastewater, reverse osmosis, water quality, treatment, reuse, and purifica",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "03",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_10",
+                  "label": "Environmental Data & AI",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_11",
+                  "label": "Monitoring, predictive frameworks, data analysis, and decision support for environmen",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_12",
+                  "label": "04",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_13",
+                  "label": "GIS & Environmental Assessment",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_14",
+                  "label": "Spatial analysis, field data, contaminated-site assessment, and environmental monitor",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_15",
+                  "label": "05",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_16",
+                  "label": "LCA & Resource Efficiency",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_17",
+                  "label": "Life-cycle thinking across water, energy, materials, emissions, and environmental hot",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_18",
+                  "label": "Impact",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_19",
+                  "label": "Research → practical environmental decisions",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_20",
+                  "label": "Bridging academic work with implementation experience from manufacturing and sustaina",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_7",
+              "label": "Environmental Engineering → Sustainability → Industry → Research → Innovation → Real-World",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Professional focus",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Environmental Engineering → Sustainability → Industry → Research → Innovation → Real-",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "This is the narrative that connects my academic training, international audit experie",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Link: Read my professional story →",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "profile",
+      "label": "Profile photo & résumé",
+      "files": [
+        {
+          "name": "profile",
+          "label": "Profile and résumé",
+          "file": "cms/content/profile.json",
+          "fields": [
+            {
+              "name": "photo",
+              "label": "Photo",
+              "widget": "image"
+            },
+            {
+              "name": "resume",
+              "label": "Resume",
+              "widget": "file"
+            },
+            {
+              "name": "intro",
+              "label": "Intro",
+              "widget": "text"
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "about_editor",
+      "label": "About me & education",
+      "files": [
+        {
+          "name": "about",
+          "label": "About me & education",
+          "file": "cms/content/editor/about.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "A professional path connecting engineering, sustainability, research, and education.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "About",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "A professional path connecting engineering, sustainability, research, and education.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "My work combines technical environmental training with years of manufacturing, audit,",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "Environmental engineer with an industrial sustainability foundation.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Professional identity",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Environmental engineer with an industrial sustainability foundation.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "I began in textile engineering, where I developed a practical understanding of manufa",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "I later expanded into Environmental Sciences & Management and Environmental Engineeri",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Across third-party auditing and quality-assurance roles, I evaluated management syste",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "I completed an M.S. in Environmental Engineering at Lamar University in 2026 and supp",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "Education",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "2026",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "M.S. Environmental Engineering",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "Lamar University, Texas, USA",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_10",
+                  "label": "2022",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_11",
+                  "label": "M.S. Environmental Sciences & Management",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_12",
+                  "label": "Jahangirnagar University",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_13",
+                  "label": "2019",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_14",
+                  "label": "B.S. Textile Engineering",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_15",
+                  "label": "BGMEA University of Fashion & Technology",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_16",
+                  "label": "Professional affiliations",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_17",
+                  "label": "ASCE",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_18",
+                  "label": "American Society of Civil Engineers",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_19",
+                  "label": "AAEES",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_20",
+                  "label": "American Academy of Environmental Engineers and Scientists",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_21",
+                  "label": "IEEE GRSS",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_22",
+                  "label": "IEEE Geoscience and Remote Sensing Society",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_23",
+                  "label": "Environmental & sustainability communities",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_24",
+                  "label": "Professional engagement spanning environmental science, environmental practice, and s",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "research_editor",
+      "label": "Research interests",
+      "files": [
+        {
+          "name": "research",
+          "label": "Research interests",
+          "file": "cms/content/editor/research.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "Environmental research designed to support better decisions.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Research",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Environmental research designed to support better decisions.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "My research interests connect sustainable manufacturing, water systems, environmental",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "Five connected areas.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Research themes",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Five connected areas.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Until individual project records are fully documented, this page deliberately present",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Sustainable & Circular Textiles",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Environmental performance in textile systems, circularity, recycled materials, tracea",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Water & Wastewater Systems",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "Industrial wastewater, reverse osmosis, purification, treatment efficiency, water qua",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Environmental Data & AI",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "Predictive environmental frameworks, real-time monitoring, machine learning, and data",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "GIS & Environmental Assessment",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_10",
+                  "label": "Geospatial analysis, field data, site assessment, plume delineation, and environmenta",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_11",
+                  "label": "LCA & Resource Efficiency",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_12",
+                  "label": "Life-cycle assessment, environmental hotspots, water and energy use, materials, and c",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_13",
+                  "label": "Research-to-Impact",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_14",
+                  "label": "Environmental problem → research & data → engineering analysis → practical solution →",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_3",
+              "label": "Research & field-based work already represented on this site.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Selected activity",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Research & field-based work already represented on this site.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Life-cycle thinking",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Recycled Cotton LCA Research",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Ongoing research interest focused on evaluating the environmental implications of rec",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "GIS & field methods",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "GIS Environmental Field Data Collection",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Field-based geospatial learning and data collection supporting environmental analysis",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "Link: View fieldwork photographs →",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_4",
+              "label": "See the scholarly work behind these themes.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Research outputs",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "See the scholarly work behind these themes.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "The Publications page provides the formal research record, while Insights translates ",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Link: View publications →",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Link: Read Insights →",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "experience_editor",
+      "label": "Experience & standards",
+      "files": [
+        {
+          "name": "experience",
+          "label": "Experience & standards",
+          "file": "cms/content/editor/experience.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "International sustainability, audit, quality, research, and education experience.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Experience",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "International sustainability, audit, quality, research, and education experience.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Professional work spanning third-party assessments, certification-related quality fun",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "Statistics",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "400+",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Audits & assessments",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "3",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Countries",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "2019–2024",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Audit / QA experience",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "2025–2026",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Research assistant",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "2026–",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "Environmental education",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_3",
+              "label": "Experience built from manufacturing systems outward.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Professional timeline",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Experience built from manufacturing systems outward.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Education",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Environmental Systems Teacher",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Port Arthur Independent School District · Texas",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Teach Environmental Systems and connect environmental science concepts with real-worl",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "Research",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Research Assistant — Center for Resiliency",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "Lamar University · Texas",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "Supported resilience and sustainability-related research, environmental analysis, tec",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_10",
+                  "label": "Leadership & QA",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_11",
+                  "label": "Supervisor — Quality Assurance",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_12",
+                  "label": "GSCS International Ltd. · Multi-country coverage",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_13",
+                  "label": "Reviewed audit evidence, nonconformities, corrective actions, traceability, and certi",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_14",
+                  "label": "Audit & review",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_15",
+                  "label": "Reviewer / Lead Auditor",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_16",
+                  "label": "GSCS International Ltd. / CERES GmbH",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_17",
+                  "label": "Conducted and reviewed sustainability and management-system audits, evaluated evidenc",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_18",
+                  "label": "Auditing",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_19",
+                  "label": "Auditor",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_20",
+                  "label": "GSCS International Ltd.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_21",
+                  "label": "Performed manufacturing-facility assessments covering management systems, sustainabil",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_4",
+              "label": "Recognizable names, presented without implying endorsement.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Standards & frameworks experience",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Recognizable names, presented without implying endorsement.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Each custom badge links to the respective official organization or standard-informati",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Link: GOTS Global Organic Textile Standard Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "GOTS",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Link: GRS Global Recycled Standard Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "GRS",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Link: RCS Recycled Claim Standard Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "RCS",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "Link: OCS Organic Content Standard Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_10",
+                  "label": "OCS",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_11",
+                  "label": "Link: RDS Responsible Down Standard Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_12",
+                  "label": "RDS",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_13",
+                  "label": "Link: Better Cotton Better Cotton Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_14",
+                  "label": "Better Cotton",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_15",
+                  "label": "Link: SMETA Sedex Members Ethical Trade Audit Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_16",
+                  "label": "SMETA",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_17",
+                  "label": "Link: ISO 9001 Quality management systems Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_18",
+                  "label": "ISO 9001",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_19",
+                  "label": "Link: ISO 14001 Environmental management systems Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_20",
+                  "label": "ISO 14001",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_21",
+                  "label": "Link: ISO 45001 Occupational health & safety Official information ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_22",
+                  "label": "ISO 45001",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_23",
+                  "label": "These are custom website badges used to describe professional experience. They are no",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "publications_editor",
+      "label": "Publications",
+      "files": [
+        {
+          "name": "publications",
+          "label": "Publications",
+          "file": "cms/content/editor/publications.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "Scholarly research across environmental engineering and sustainability.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Publications",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Scholarly research across environmental engineering and sustainability.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "A complete publication record spanning water treatment, environmental AI, GIS, coasta",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "10 publications",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Research record",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "For live citation counts and author metrics, use the linked Google Scholar profile ra",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "publications",
+              "label": "Publication records",
+              "widget": "list",
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Paper title",
+                  "widget": "string"
+                },
+                {
+                  "name": "category",
+                  "label": "Year and topic",
+                  "widget": "string"
+                },
+                {
+                  "name": "details",
+                  "label": "Journal / publication details",
+                  "widget": "text"
+                },
+                {
+                  "name": "links",
+                  "label": "Links",
+                  "widget": "list",
+                  "required": false,
+                  "fields": [
+                    {
+                      "name": "label",
+                      "label": "Link label",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "url",
+                      "label": "URL",
+                      "widget": "string"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "innovation_editor",
+      "label": "Patents & innovation",
+      "files": [
+        {
+          "name": "innovation",
+          "label": "Patents & innovation",
+          "file": "cms/content/editor/innovation.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "Environmental technology, systems thinking, and intellectual property.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Innovation",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Environmental technology, systems thinking, and intellectual property.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "A dedicated space for technology concepts, prototypes, validation work, and public pa",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "From environmental problem to validated solution.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Innovation framework",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "From environmental problem to validated solution.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "This section is intentionally conservative: no patent number, grant status, or public",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Problem Definition",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Identify a measurable environmental or sustainability problem with meaningful operati",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "System Design",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "Connect sensing, data, attribution, traceability, environmental indicators, and decis",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Validation",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "Develop evidence through simulation, prototype work, pilot evaluation, or real-world ",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_3",
+              "label": "Public patent information will appear here when verified.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Patent & IP",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Public patent information will appear here when verified.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "The site is already structured so that an official U.S. publication number, patent nu",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "engagement_editor",
+      "label": "Events, awards & media",
+      "files": [
+        {
+          "name": "engagement",
+          "label": "Events, awards & media",
+          "file": "cms/content/editor/engagement.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "Conferences, leadership, and environmental fieldwork.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Professional engagement",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Conferences, leadership, and environmental fieldwork.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Selected photographs that document professional sustainability engagement and applied",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "Statistics",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Image: Md Rashedul Islam at Textile Exchange Conference 2024",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Textile Exchange Conference — USA, 2024",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Professional engagement in textile sustainability, responsible sourcing, certificatio",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Image: Md Rashedul Islam at an organic and textile conference in Indore, India",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Organic & Textile Conference — Indore, India, 2023",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Industry engagement around organic textiles, certification, and sustainability.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "Image: Md Rashedul Islam during professional engagement",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Professional leadership",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "Quality assurance and sustainability-related professional engagement.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "Image: GIS field data collection",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "item_10",
+                  "label": "GIS Field Data Collection — 2024",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_11",
+                  "label": "Applied geospatial field measurement and data collection during university coursework",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_12",
+                  "label": "Image: Additional GIS fieldwork",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "item_13",
+                  "label": "Applied geospatial learning",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_14",
+                  "label": "Field-based spatial data collection and environmental interpretation.",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_3",
+              "label": "Best Team Leader of the Year",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Recognition · 2022",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Best Team Leader of the Year",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Recognition from GSCS International Ltd. for team leadership and professional contrib",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Media · Aug 17, 2026",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Cleaner Water, Clearer Air",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Published interview on environmental engineering, data, monitoring, water and air qua",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "Link: Read interview ↗",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "consulting_editor",
+      "label": "Consulting services",
+      "files": [
+        {
+          "name": "consulting",
+          "label": "Consulting services",
+          "file": "cms/content/editor/consulting.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "Independent environmental & sustainability consulting.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Consulting",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Independent environmental & sustainability consulting.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Practical support for organizations working on environmental management, sustainabili",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "Built around implementation and readiness.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Services",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Built around implementation and readiness.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Consulting is positioned as a secondary professional offering alongside environmental",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Environmental Compliance Readiness",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Gap identification, documentation review, management-system preparation, and practica",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Sustainability Audit Readiness",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_6",
+                  "label": "Preparation for responsible-sourcing and textile sustainability requirements without ",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "ISO / EMS Readiness",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_8",
+                  "label": "Environmental-management-system structure, internal gap assessment, objectives, contr",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "CAP & Root-Cause Support",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_10",
+                  "label": "Corrective-action planning, root-cause logic, evidence organization, and follow-up sy",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_11",
+                  "label": "Resource Efficiency",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_12",
+                  "label": "Water, energy, wastewater, waste, and process-data review to identify environmental i",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_13",
+                  "label": "Traceability & Training",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_14",
+                  "label": "Chain-of-custody readiness, environmental traceability concepts, staff training, and ",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_15",
+                  "label": "Independent consulting services. No affiliation with, endorsement by, or authority to",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_3",
+              "label": "Need help organizing an environmental or sustainability readiness problem?",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Discuss a project",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Need help organizing an environmental or sustainability readiness problem?",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Use the contact page to describe the facility type, challenge, desired outcome, and a",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Link: Discuss a consulting project →",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "contact_editor",
+      "label": "Contact information",
+      "files": [
+        {
+          "name": "contact",
+          "label": "Contact information",
+          "file": "cms/content/editor/contact.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "Connect for research, professional collaboration, or consulting.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Contact",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Connect for research, professional collaboration, or consulting.",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "The simplest way to reach me is by email or LinkedIn.",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "rashedul.env@gmail.com",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Email",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "rashedul.env@gmail.com",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Research collaboration, environmental engineering, sustainability, professional oppor",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "item_3",
+                  "label": "Link: Send email →",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_4",
+                  "label": "Professional profiles",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_5",
+                  "label": "Research & professional links",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_7",
+                  "label": "Link: LinkedIn ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_9",
+                  "label": "Link: Google Scholar ↗",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_11",
+                  "label": "Link: ORCID ↗",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "projects_editor",
+      "label": "Projects page",
+      "files": [
+        {
+          "name": "projects",
+          "label": "Projects page",
+          "file": "cms/content/editor/projects.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "Research & Engineering Projects",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Applied research",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Research & Engineering Projects",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Academic work, applied environmental analysis and digital tools.",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "Life Cycle Assessment of a Recycled Cotton T-Shirt",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
+      "name": "insights_editor",
+      "label": "Insights page",
+      "files": [
+        {
+          "name": "insights",
+          "label": "Insights page",
+          "file": "cms/content/editor/insights.json",
+          "fields": [
+            {
+              "name": "section_1",
+              "label": "Research & Sustainability Insights",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "item_0",
+                  "label": "Insights",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_1",
+                  "label": "Research & Sustainability Insights",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "item_2",
+                  "label": "Experience-informed perspectives on environmental engineering, sustainable manufactur",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
+            },
+            {
+              "name": "section_2",
+              "label": "30 professional insights.",
+              "widget": "object",
+              "collapsed": true,
+              "fields": [
+                {
+                  "name": "visible",
+                  "label": "Show this section",
+                  "widget": "boolean",
+                  "default": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "format": "json"
+    },
+    {
       "name": "blogs",
-      "label": "Blogs",
+      "label": "Blogs & insights",
       "folder": "cms/content/blogs",
       "create": true,
       "delete": false,
@@ -45,14 +2490,16 @@
         {
           "name": "body",
           "label": "Body",
-          "widget": "markdown"
+          "widget": "markdown",
+          "hint": "Use the rich text toolbar; existing HTML can be retained in Markdown mode."
         },
         {
           "name": "order",
           "label": "Order",
           "widget": "number",
           "default": 999,
-          "value_type": "int"
+          "value_type": "int",
+          "hint": "Lower numbers appear first."
         },
         {
           "name": "context",
@@ -65,12 +2512,29 @@
           "label": "Date Label",
           "widget": "string",
           "required": false
+        },
+        {
+          "name": "visible",
+          "label": "Show on website",
+          "widget": "boolean",
+          "default": true
+        },
+        {
+          "name": "featured",
+          "label": "Feature on homepage",
+          "widget": "boolean",
+          "default": false
         }
+      ],
+      "summary": "{{title}}",
+      "sortable_fields": [
+        "title",
+        "order"
       ]
     },
     {
       "name": "projects",
-      "label": "Projects",
+      "label": "Research projects",
       "folder": "cms/content/projects",
       "create": true,
       "delete": false,
@@ -102,191 +2566,136 @@
         {
           "name": "body",
           "label": "Body",
-          "widget": "markdown"
+          "widget": "markdown",
+          "hint": "Use the rich text toolbar; existing HTML can be retained in Markdown mode."
         },
         {
           "name": "order",
           "label": "Order",
           "widget": "number",
           "default": 999,
-          "value_type": "int"
+          "value_type": "int",
+          "hint": "Lower numbers appear first."
         },
         {
           "name": "details",
           "label": "Details",
           "widget": "string"
+        },
+        {
+          "name": "visible",
+          "label": "Show on website",
+          "widget": "boolean",
+          "default": true
+        },
+        {
+          "name": "featured",
+          "label": "Feature on homepage",
+          "widget": "boolean",
+          "default": false
         }
+      ],
+      "summary": "{{title}}",
+      "sortable_fields": [
+        "title",
+        "order"
       ]
     },
     {
-      "name": "profile",
-      "label": "Profile & r\u00e9sum\u00e9",
+      "name": "settings",
+      "label": "Appearance, navigation & SEO",
       "files": [
         {
-          "name": "profile",
-          "label": "Profile and r\u00e9sum\u00e9",
-          "file": "cms/content/profile.json",
+          "name": "settings",
+          "label": "Website settings",
+          "file": "cms/content/settings.json",
           "fields": [
             {
-              "name": "photo",
-              "label": "Photo",
-              "widget": "image"
+              "name": "primary",
+              "label": "Primary color",
+              "widget": "color"
             },
             {
-              "name": "resume",
-              "label": "Resume",
-              "widget": "file"
+              "name": "accent",
+              "label": "Accent color",
+              "widget": "color"
             },
             {
-              "name": "intro",
-              "label": "Intro",
-              "widget": "text"
+              "name": "font",
+              "label": "Font",
+              "widget": "select",
+              "options": [
+                "system",
+                "Arial",
+                "Georgia",
+                "Verdana"
+              ]
+            },
+            {
+              "name": "navigation",
+              "label": "Navigation menu",
+              "widget": "list",
+              "summary": "{{fields.label}}",
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Menu label",
+                  "widget": "string"
+                },
+                {
+                  "name": "path",
+                  "label": "Page path",
+                  "widget": "string"
+                },
+                {
+                  "name": "visible",
+                  "label": "Show in menu",
+                  "widget": "boolean",
+                  "default": true
+                }
+              ]
+            },
+            {
+              "name": "seo",
+              "label": "Search engine settings",
+              "widget": "list",
+              "summary": "{{fields.page}}",
+              "fields": [
+                {
+                  "name": "page",
+                  "label": "Page",
+                  "widget": "select",
+                  "options": [
+                    "index",
+                    "about",
+                    "research",
+                    "experience",
+                    "publications",
+                    "innovation",
+                    "engagement",
+                    "consulting",
+                    "contact",
+                    "projects",
+                    "insights"
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "Search title",
+                  "widget": "string"
+                },
+                {
+                  "name": "description",
+                  "label": "Search description",
+                  "widget": "text",
+                  "required": false
+                }
+              ]
             }
           ]
         }
-      ]
-    },
-    {
-      "name": "pages",
-      "label": "Professional pages (advanced HTML)",
-      "files": [
-        {
-          "name": "about",
-          "label": "About",
-          "file": "cms/content/pages/about.json",
-          "fields": [
-            {
-              "name": "title",
-              "label": "Title",
-              "widget": "string"
-            },
-            {
-              "name": "body",
-              "label": "Body",
-              "widget": "text"
-            }
-          ]
-        },
-        {
-          "name": "consulting",
-          "label": "Consulting",
-          "file": "cms/content/pages/consulting.json",
-          "fields": [
-            {
-              "name": "title",
-              "label": "Title",
-              "widget": "string"
-            },
-            {
-              "name": "body",
-              "label": "Body",
-              "widget": "text"
-            }
-          ]
-        },
-        {
-          "name": "contact",
-          "label": "Contact",
-          "file": "cms/content/pages/contact.json",
-          "fields": [
-            {
-              "name": "title",
-              "label": "Title",
-              "widget": "string"
-            },
-            {
-              "name": "body",
-              "label": "Body",
-              "widget": "text"
-            }
-          ]
-        },
-        {
-          "name": "engagement",
-          "label": "Engagement",
-          "file": "cms/content/pages/engagement.json",
-          "fields": [
-            {
-              "name": "title",
-              "label": "Title",
-              "widget": "string"
-            },
-            {
-              "name": "body",
-              "label": "Body",
-              "widget": "text"
-            }
-          ]
-        },
-        {
-          "name": "experience",
-          "label": "Experience",
-          "file": "cms/content/pages/experience.json",
-          "fields": [
-            {
-              "name": "title",
-              "label": "Title",
-              "widget": "string"
-            },
-            {
-              "name": "body",
-              "label": "Body",
-              "widget": "text"
-            }
-          ]
-        },
-        {
-          "name": "innovation",
-          "label": "Innovation",
-          "file": "cms/content/pages/innovation.json",
-          "fields": [
-            {
-              "name": "title",
-              "label": "Title",
-              "widget": "string"
-            },
-            {
-              "name": "body",
-              "label": "Body",
-              "widget": "text"
-            }
-          ]
-        },
-        {
-          "name": "publications",
-          "label": "Publications",
-          "file": "cms/content/pages/publications.json",
-          "fields": [
-            {
-              "name": "title",
-              "label": "Title",
-              "widget": "string"
-            },
-            {
-              "name": "body",
-              "label": "Body",
-              "widget": "text"
-            }
-          ]
-        },
-        {
-          "name": "research",
-          "label": "Research",
-          "file": "cms/content/pages/research.json",
-          "fields": [
-            {
-              "name": "title",
-              "label": "Title",
-              "widget": "string"
-            },
-            {
-              "name": "body",
-              "label": "Body",
-              "widget": "text"
-            }
-          ]
-        }
-      ]
+      ],
+      "format": "json"
     }
   ]
 }

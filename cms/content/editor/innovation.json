@@ -1,0 +1,26 @@
+{
+  "section_1": {
+    "visible": true,
+    "item_0": "Innovation",
+    "item_1": "Environmental technology, systems thinking, and intellectual property.",
+    "item_2": "A dedicated space for technology concepts, prototypes, validation work, and public patent information when official records are appropriate to disclose."
+  },
+  "section_2": {
+    "visible": true,
+    "item_0": "Innovation framework",
+    "item_1": "From environmental problem to validated solution.",
+    "item_2": "This section is intentionally conservative: no patent number, grant status, or public technical claim is shown unless it is verified and suitable for public disclosure.",
+    "item_3": "Problem Definition",
+    "item_4": "Identify a measurable environmental or sustainability problem with meaningful operational consequences.",
+    "item_5": "System Design",
+    "item_6": "Connect sensing, data, attribution, traceability, environmental indicators, and decision logic.",
+    "item_7": "Validation",
+    "item_8": "Develop evidence through simulation, prototype work, pilot evaluation, or real-world implementation."
+  },
+  "section_3": {
+    "visible": true,
+    "item_0": "Patent & IP",
+    "item_1": "Public patent information will appear here when verified.",
+    "item_2": "The site is already structured so that an official U.S. publication number, patent number, filing/publication date, inventor information, status, and USPTO link can be added without redesigning the page."
+  }
+}

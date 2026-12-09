@@ -1,0 +1,114 @@
+{
+  "primary": "#0f4b3b",
+  "accent": "#1f6b55",
+  "font": "system",
+  "navigation": [
+    {
+      "label": "About",
+      "path": "about.html",
+      "visible": true
+    },
+    {
+      "label": "Research",
+      "path": "research.html",
+      "visible": true
+    },
+    {
+      "label": "Projects",
+      "path": "projects.html",
+      "visible": true
+    },
+    {
+      "label": "Publications",
+      "path": "publications.html",
+      "visible": true
+    },
+    {
+      "label": "Experience",
+      "path": "experience.html",
+      "visible": true
+    },
+    {
+      "label": "Innovation",
+      "path": "innovation.html",
+      "visible": true
+    },
+    {
+      "label": "Insights",
+      "path": "insights.html",
+      "visible": true
+    },
+    {
+      "label": "Consulting",
+      "path": "consulting.html",
+      "visible": true
+    },
+    {
+      "label": "Engagement",
+      "path": "engagement.html",
+      "visible": true
+    },
+    {
+      "label": "Contact",
+      "path": "contact.html",
+      "visible": true
+    }
+  ],
+  "seo": [
+    {
+      "page": "index",
+      "title": "Md Rashedul Islam | Environmental Engineer & Researcher",
+      "description": "Professional website of Md Rashedul Islam, environmental engineer, sustainability professional, researcher, and educator."
+    },
+    {
+      "page": "about",
+      "title": "About | Md Rashedul Islam",
+      "description": "Professional background, education, and environmental engineering journey of Md Rashedul Islam."
+    },
+    {
+      "page": "research",
+      "title": "Research | Md Rashedul Islam",
+      "description": "Research themes of Md Rashedul Islam in environmental engineering, water, sustainable textiles, AI, GIS and LCA."
+    },
+    {
+      "page": "experience",
+      "title": "Experience | Md Rashedul Islam",
+      "description": "Professional experience of Md Rashedul Islam in sustainability auditing, quality assurance, research and environmental education."
+    },
+    {
+      "page": "publications",
+      "title": "Publications | Md Rashedul Islam",
+      "description": "Publications by Md Rashedul Islam in environmental engineering, water, AI, GIS, climate and sustainable textiles."
+    },
+    {
+      "page": "innovation",
+      "title": "Innovation | Md Rashedul Islam",
+      "description": "Innovation and environmental technology work by Md Rashedul Islam, with verified patent information to be added when public."
+    },
+    {
+      "page": "engagement",
+      "title": "Engagement | Md Rashedul Islam",
+      "description": "Conferences, professional engagement, fieldwork, recognition and media featuring Md Rashedul Islam."
+    },
+    {
+      "page": "consulting",
+      "title": "Consulting | Md Rashedul Islam",
+      "description": "Independent environmental and sustainability consulting services by Md Rashedul Islam."
+    },
+    {
+      "page": "contact",
+      "title": "Contact | Md Rashedul Islam",
+      "description": "Contact Md Rashedul Islam for environmental engineering, research, sustainability or consulting."
+    },
+    {
+      "page": "projects",
+      "title": "Research & Engineering Projects | Md Rashedul Islam",
+      "description": "Research & Engineering Projects — research and professional portfolio of Md Rashedul Islam."
+    },
+    {
+      "page": "insights",
+      "title": "Insights | Md Rashedul Islam",
+      "description": "Research and sustainability insights by Md Rashedul Islam."
+    }
+  ]
+}

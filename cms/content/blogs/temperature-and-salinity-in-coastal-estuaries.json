@@ -7,5 +7,7 @@
   "cover": "",
   "body": "<p>Freshwater inflow, tides and atmospheric forcing shape estuarine conditions.</p><h2>Practical approach</h2><p>Use monitoring records and model boundary conditions to investigate spatial gradients.</p><h2>Quality and limitations</h2><p>Compare model outputs with independent observations before applying them to management decisions.</p><h2>Applying the approach</h2><p>Start with a documented baseline and define the decision that the assessment will support. Record data sources, assumptions and responsibilities. Review the results with relevant technical personnel before adopting changes, and retain evidence for subsequent evaluation.</p><h2>Further reading</h2><p><a href=\"https://www.noaa.gov/\">Official technical resource ↗</a></p><p><a href=\"../projects.html\">Explore related engineering projects</a> · <a href=\"../insights.html\">All insights</a></p>",
   "order": 23,
-  "original": true
+  "original": true,
+  "visible": true,
+  "featured": false
 }

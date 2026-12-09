@@ -1,0 +1,34 @@
+{
+  "section_1": {
+    "visible": true,
+    "item_0": "Consulting",
+    "item_1": "Independent environmental & sustainability consulting.",
+    "item_2": "Practical support for organizations working on environmental management, sustainability readiness, traceability, resource efficiency, and corrective action."
+  },
+  "section_2": {
+    "visible": true,
+    "item_0": "Services",
+    "item_1": "Built around implementation and readiness.",
+    "item_2": "Consulting is positioned as a secondary professional offering alongside environmental engineering, research, and sustainability work.",
+    "item_3": "Environmental Compliance Readiness",
+    "item_4": "Gap identification, documentation review, management-system preparation, and practical readiness support.",
+    "item_5": "Sustainability Audit Readiness",
+    "item_6": "Preparation for responsible-sourcing and textile sustainability requirements without representing certification authority.",
+    "item_7": "ISO / EMS Readiness",
+    "item_8": "Environmental-management-system structure, internal gap assessment, objectives, controls, and continual-improvement support.",
+    "item_9": "CAP & Root-Cause Support",
+    "item_10": "Corrective-action planning, root-cause logic, evidence organization, and follow-up systems.",
+    "item_11": "Resource Efficiency",
+    "item_12": "Water, energy, wastewater, waste, and process-data review to identify environmental improvement opportunities.",
+    "item_13": "Traceability & Training",
+    "item_14": "Chain-of-custody readiness, environmental traceability concepts, staff training, and implementation support.",
+    "item_15": "Independent consulting services. No affiliation with, endorsement by, or authority to issue certification on behalf of the standards or organizations referenced on this website is implied."
+  },
+  "section_3": {
+    "visible": true,
+    "item_0": "Discuss a project",
+    "item_1": "Need help organizing an environmental or sustainability readiness problem?",
+    "item_2": "Use the contact page to describe the facility type, challenge, desired outcome, and approximate timeline.",
+    "item_3": "contact.html"
+  }
+}

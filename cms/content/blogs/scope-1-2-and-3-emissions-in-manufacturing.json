@@ -7,5 +7,7 @@
   "cover": "",
   "body": "<p>Emissions inventories distinguish direct, purchased-energy and value-chain emissions.</p><h2>Practical approach</h2><p>Define organizational boundaries, collect activity data and document emission factors.</p><h2>Quality and limitations</h2><p>Report uncertainty and avoid double counting within each inventory category.</p><h2>Applying the approach</h2><p>Start with a documented baseline and define the decision that the assessment will support. Record data sources, assumptions and responsibilities. Review the results with relevant technical personnel before adopting changes, and retain evidence for subsequent evaluation.</p><h2>Further reading</h2><p><a href=\"https://ghgprotocol.org/\">Official technical resource ↗</a></p><p><a href=\"../projects.html\">Explore related engineering projects</a> · <a href=\"../insights.html\">All insights</a></p>",
   "order": 20,
-  "original": true
+  "original": true,
+  "visible": true,
+  "featured": false
 }

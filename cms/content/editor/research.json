@@ -1,0 +1,46 @@
+{
+  "section_1": {
+    "visible": true,
+    "item_0": "Research",
+    "item_1": "Environmental research designed to support better decisions.",
+    "item_2": "My research interests connect sustainable manufacturing, water systems, environmental data, GIS, life-cycle thinking, and emerging technologies."
+  },
+  "section_2": {
+    "visible": true,
+    "item_0": "Research themes",
+    "item_1": "Five connected areas.",
+    "item_2": "Until individual project records are fully documented, this page deliberately presents verified themes and outputs rather than inventing project-level claims.",
+    "item_3": "Sustainable & Circular Textiles",
+    "item_4": "Environmental performance in textile systems, circularity, recycled materials, traceability, and sustainable manufacturing.",
+    "item_5": "Water & Wastewater Systems",
+    "item_6": "Industrial wastewater, reverse osmosis, purification, treatment efficiency, water quality, and reuse.",
+    "item_7": "Environmental Data & AI",
+    "item_8": "Predictive environmental frameworks, real-time monitoring, machine learning, and data-supported decision-making.",
+    "item_9": "GIS & Environmental Assessment",
+    "item_10": "Geospatial analysis, field data, site assessment, plume delineation, and environmental monitoring.",
+    "item_11": "LCA & Resource Efficiency",
+    "item_12": "Life-cycle assessment, environmental hotspots, water and energy use, materials, and circular resource systems.",
+    "item_13": "Research-to-Impact",
+    "item_14": "Environmental problem → research & data → engineering analysis → practical solution → measurable environmental value."
+  },
+  "section_3": {
+    "visible": true,
+    "item_0": "Selected activity",
+    "item_1": "Research & field-based work already represented on this site.",
+    "item_2": "Life-cycle thinking",
+    "item_3": "Recycled Cotton LCA Research",
+    "item_4": "Ongoing research interest focused on evaluating the environmental implications of recycled cotton and textile material choices for the U.S. market.",
+    "item_5": "GIS & field methods",
+    "item_6": "GIS Environmental Field Data Collection",
+    "item_7": "Field-based geospatial learning and data collection supporting environmental analysis and spatial interpretation.",
+    "item_8": "engagement.html"
+  },
+  "section_4": {
+    "visible": true,
+    "item_0": "Research outputs",
+    "item_1": "See the scholarly work behind these themes.",
+    "item_2": "The Publications page provides the formal research record, while Insights translates technical topics into accessible professional analysis.",
+    "item_3": "publications.html",
+    "item_4": "insights.html"
+  }
+}

@@ -5,5 +5,7 @@
   "summary": "Compare virgin and recycled cotton using a cradle-to-gate scope and a functional unit of 1 kg finished garment.",
   "cover": "/assets/projects/recycled-cotton.png",
   "body": "<h2>Objective</h2><p>Compare virgin and recycled cotton using a cradle-to-gate scope and a functional unit of 1 kg finished garment.</p><h2>Method and findings</h2><p>The report reviews inventory requirements, impact categories, OpenLCA and TRACI. Literature suggests potential water, energy and carbon savings; these are not independently validated model results.</p><img alt=\"Original project figure\" class=\"project-image\" loading=\"lazy\" src=\"assets/projects/recycled-cotton.png\"/><p><a href=\"projects.html\">← All projects</a></p>",
-  "order": 0
+  "order": 0,
+  "visible": true,
+  "featured": true
 }

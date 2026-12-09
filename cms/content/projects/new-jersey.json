@@ -5,5 +5,7 @@
   "summary": "Develop a planning framework for living shorelines.",
   "cover": "",
   "body": "<h2>Objective</h2><p>Develop a planning framework for living shorelines.</p><h2>Method and findings</h2><p>The group report reviews case studies and integrates engineering, ecological and economic considerations. It is a collaborative academic framework, not a claim of sole authorship or implementation.</p><p><a href=\"projects.html\">← All projects</a></p>",
-  "order": 5
+  "order": 5,
+  "visible": true,
+  "featured": false
 }

@@ -1,0 +1,9 @@
+{
+  "title": "AQSentinel",
+  "category": "Air quality",
+  "details": "Digital engineering toolkit \u00b7 GitHub portfolio",
+  "summary": "Urban air-quality monitoring toolkit for low-cost sensor networks: US EPA AQI, sensor calibration, fault/anomaly detection and short-term PM2.5 forecasting.",
+  "cover": "",
+  "order": 9,
+  "body": "## Overview\n\nUrban air-quality monitoring toolkit for low-cost sensor networks: US EPA AQI, sensor calibration, fault/anomaly detection and short-term PM2.5 forecasting.\n\n## Toolkit functions\n\naqi, calibrate, anomaly, forecast\n\n## Source code\n\n[View repository](https://github.com/rashedulislamenv/aqsentinel)\n\nFunction descriptions are from the portfolio; independent performance validation is not claimed.\n\n[All projects](/projects.html)"
+}

@@ -1,0 +1,292 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "rashedulislam-env/rashedulislam-env.github.io",
+    "branch": "main",
+    "base_url": "https://auth.mdrashedulislam.com",
+    "auth_endpoint": "auth"
+  },
+  "publish_mode": "editorial_workflow",
+  "media_folder": "assets/uploads",
+  "public_folder": "/assets/uploads",
+  "site_url": "https://mdrashedulislam.com",
+  "collections": [
+    {
+      "name": "blogs",
+      "label": "Blogs",
+      "folder": "cms/content/blogs",
+      "create": true,
+      "delete": false,
+      "extension": "json",
+      "format": "json",
+      "slug": "{{slug}}",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Title",
+          "widget": "string"
+        },
+        {
+          "name": "category",
+          "label": "Category",
+          "widget": "string"
+        },
+        {
+          "name": "summary",
+          "label": "Summary",
+          "widget": "text"
+        },
+        {
+          "name": "cover",
+          "label": "Cover",
+          "widget": "image",
+          "required": false
+        },
+        {
+          "name": "body",
+          "label": "Body",
+          "widget": "markdown"
+        },
+        {
+          "name": "order",
+          "label": "Order",
+          "widget": "number",
+          "default": 999,
+          "value_type": "int"
+        },
+        {
+          "name": "context",
+          "label": "Context",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "date_label",
+          "label": "Date Label",
+          "widget": "string",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "projects",
+      "label": "Projects",
+      "folder": "cms/content/projects",
+      "create": true,
+      "delete": false,
+      "extension": "json",
+      "format": "json",
+      "slug": "{{slug}}",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Title",
+          "widget": "string"
+        },
+        {
+          "name": "category",
+          "label": "Category",
+          "widget": "string"
+        },
+        {
+          "name": "summary",
+          "label": "Summary",
+          "widget": "text"
+        },
+        {
+          "name": "cover",
+          "label": "Cover",
+          "widget": "image",
+          "required": false
+        },
+        {
+          "name": "body",
+          "label": "Body",
+          "widget": "markdown"
+        },
+        {
+          "name": "order",
+          "label": "Order",
+          "widget": "number",
+          "default": 999,
+          "value_type": "int"
+        },
+        {
+          "name": "details",
+          "label": "Details",
+          "widget": "string"
+        }
+      ]
+    },
+    {
+      "name": "profile",
+      "label": "Profile & r\u00e9sum\u00e9",
+      "files": [
+        {
+          "name": "profile",
+          "label": "Profile and r\u00e9sum\u00e9",
+          "file": "cms/content/profile.json",
+          "fields": [
+            {
+              "name": "photo",
+              "label": "Photo",
+              "widget": "image"
+            },
+            {
+              "name": "resume",
+              "label": "Resume",
+              "widget": "file"
+            },
+            {
+              "name": "intro",
+              "label": "Intro",
+              "widget": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pages",
+      "label": "Professional pages (advanced HTML)",
+      "files": [
+        {
+          "name": "about",
+          "label": "About",
+          "file": "cms/content/pages/about.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "body",
+              "label": "Body",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "consulting",
+          "label": "Consulting",
+          "file": "cms/content/pages/consulting.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "body",
+              "label": "Body",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "contact",
+          "label": "Contact",
+          "file": "cms/content/pages/contact.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "body",
+              "label": "Body",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "engagement",
+          "label": "Engagement",
+          "file": "cms/content/pages/engagement.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "body",
+              "label": "Body",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "experience",
+          "label": "Experience",
+          "file": "cms/content/pages/experience.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "body",
+              "label": "Body",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "innovation",
+          "label": "Innovation",
+          "file": "cms/content/pages/innovation.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "body",
+              "label": "Body",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "publications",
+          "label": "Publications",
+          "file": "cms/content/pages/publications.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "body",
+              "label": "Body",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "research",
+          "label": "Research",
+          "file": "cms/content/pages/research.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "body",
+              "label": "Body",
+              "widget": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

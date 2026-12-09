@@ -1,0 +1,9 @@
+{
+  "title": "Ordinary Kriging and Spatial Prediction",
+  "category": "Geostatistics · Python",
+  "details": "CVEN 5370 · Academic notebook",
+  "summary": "Compare ordinary kriging with a global linear model and assess spatial prediction uncertainty.",
+  "cover": "/assets/projects/kriging.png",
+  "body": "<h2>Objective</h2><p>Compare ordinary kriging with a global linear model and assess spatial prediction uncertainty.</p><h2>Method and findings</h2><p>The notebook selects a spherical variogram using training error, not independent validation. It identifies higher uncertainty away from samples and suggests additional southeastern sampling.</p><img alt=\"Original project figure\" class=\"project-image\" loading=\"lazy\" src=\"assets/projects/kriging.png\"/><p><a href=\"projects.html\">← All projects</a></p>",
+  "order": 3
+}

@@ -1,0 +1,9 @@
+{
+  "title": "GIS-Based Flood Hazard and Risk Assessment in Jefferson County",
+  "category": "ArcGIS Pro · Flood risk",
+  "details": "GEOL 5312 · Proposal · February 1, 2026",
+  "summary": "Assess flood hazard alongside terrain and land cover using ArcGIS Pro.",
+  "cover": "",
+  "body": "<h2>Objective</h2><p>Assess flood hazard alongside terrain and land cover using ArcGIS Pro.</p><h2>Method and findings</h2><p>The proposed workflow combines FEMA NFHL, USGS elevation and land cover layers. Flood maps and area statistics are planned outputs; completion has not been verified.</p><p><a href=\"projects.html\">← All projects</a></p>",
+  "order": 6
+}

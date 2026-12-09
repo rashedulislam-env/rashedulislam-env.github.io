@@ -1,0 +1,9 @@
+{
+  "title": "SolarDesal",
+  "category": "Water & effluent treatment",
+  "details": "Digital engineering toolkit \u00b7 GitHub portfolio",
+  "summary": "Solar desalination screening toolkit: solar-still thermal model, PV-RO sizing, levelised cost of water and multi-criteria comparison.",
+  "cover": "",
+  "order": 10,
+  "body": "## Overview\n\nSolar desalination screening toolkit: solar-still thermal model, PV-RO sizing, levelised cost of water and multi-criteria comparison.\n\n## Toolkit functions\n\nstill, pvro, lcow, compare\n\n## Source code\n\n[View repository](https://github.com/rashedulislamenv/solardesal)\n\nFunction descriptions are from the portfolio; independent performance validation is not claimed.\n\n[All projects](/projects.html)"
+}

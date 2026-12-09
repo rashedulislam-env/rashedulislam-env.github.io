@@ -1,0 +1,9 @@
+{
+  "title": "BlueCarbon-WQ",
+  "category": "Coastal carbon",
+  "details": "Digital engineering toolkit \u00b7 GitHub portfolio",
+  "summary": "Coastal blue-carbon toolkit: soil carbon stock accounting, sequestration projection, ML soil-carbon predictor and CCME water quality index.",
+  "cover": "",
+  "order": 11,
+  "body": "## Overview\n\nCoastal blue-carbon toolkit: soil carbon stock accounting, sequestration projection, ML soil-carbon predictor and CCME water quality index.\n\n## Toolkit functions\n\nstock, sequester, predict, wqi\n\n## Source code\n\n[View repository](https://github.com/rashedulislamenv/bluecarbon-wq)\n\nFunction descriptions are from the portfolio; independent performance validation is not claimed.\n\n[All projects](/projects.html)"
+}

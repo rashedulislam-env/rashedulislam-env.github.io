@@ -1,0 +1,9 @@
+{
+  "title": "Wind-Driven Temperature and Salinity Dynamics in Sabine Lake",
+  "category": "EFDC · Water quality",
+  "details": "CVEN 6345 · December 10, 2025",
+  "summary": "Model summer hydrodynamics, temperature and salinity using EFDC.",
+  "cover": "/assets/projects/sabine-lake.png",
+  "body": "<h2>Objective</h2><p>Model summer hydrodynamics, temperature and salinity using EFDC.</p><h2>Method and findings</h2><p>The report describes an 8,707-cell grid, monitoring datasets, summer 2024 calibration and June 2025 comparison. Higher winds coincided with cooler, more uniform temperatures; the scenario is not a controlled causal experiment.</p><img alt=\"Original project figure\" class=\"project-image\" loading=\"lazy\" src=\"assets/projects/sabine-lake.png\"/><p><a href=\"projects.html\">← All projects</a></p>",
+  "order": 1
+}
